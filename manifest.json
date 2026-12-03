@@ -1,0 +1,482 @@
+[
+  {
+    "id": 0,
+    "name": "ABBA",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_ABBA.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_ABBA.glb"
+  },
+  {
+    "id": 1,
+    "name": "AUBREY 1STR",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_AUBREY_1STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_AUBREY_1STR.glb"
+  },
+  {
+    "id": 2,
+    "name": "AUBREY 2STR",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_AUBREY_2STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_AUBREY_2STR.glb"
+  },
+  {
+    "id": 3,
+    "name": "AUBREY 3STR",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_AUBREY_3STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_AUBREY_3STR.glb"
+  },
+  {
+    "id": 4,
+    "name": "Allora",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Allora.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Allora.glb"
+  },
+  {
+    "id": 5,
+    "name": "ELENA 1 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_ELENA_1_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_ELENA_1_Seater.glb"
+  },
+  {
+    "id": 6,
+    "name": "ELENA 2 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_ELENA_2_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_ELENA_2_Seater.glb"
+  },
+  {
+    "id": 7,
+    "name": "ELENA 3 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_ELENA_3_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_ELENA_3_Seater.glb"
+  },
+  {
+    "id": 8,
+    "name": "Gloria Low Back",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Gloria Low Back.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Gloria Low Back.glb"
+  },
+  {
+    "id": 9,
+    "name": "HUDSON 1 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_1_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_1_Seater.glb"
+  },
+  {
+    "id": 10,
+    "name": "HUDSON 2.5 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_2.5_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_2.5_Seater.glb"
+  },
+  {
+    "id": 11,
+    "name": "HUDSON 2 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_2_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_2_Seater.glb"
+  },
+  {
+    "id": 12,
+    "name": "HUDSON 3 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_3_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_3_Seater.glb"
+  },
+  {
+    "id": 13,
+    "name": "HUDSON 4 Seater",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_4_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_4_Seater.glb"
+  },
+  {
+    "id": 14,
+    "name": "HUDSON DAYBED",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_DAYBED.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_DAYBED.glb"
+  },
+  {
+    "id": 15,
+    "name": "HUDSON L SHAPE",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_HUDSON_L_SHAPE.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_HUDSON_L_SHAPE.glb"
+  },
+  {
+    "id": 16,
+    "name": "Leon 1 SEATER",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Leon_1_SEATER.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Leon_1_SEATER.glb"
+  },
+  {
+    "id": 17,
+    "name": "Leon 2 SEATER",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Leon_2_SEATER.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Leon_2_SEATER.glb"
+  },
+  {
+    "id": 18,
+    "name": "Leon 3 SEATER",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Leon_3_SEATER.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Leon_3_SEATER.glb"
+  },
+  {
+    "id": 19,
+    "name": "RIVA",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_RIVA.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_RIVA.glb"
+  },
+  {
+    "id": 20,
+    "name": "WINTON",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_WINTON.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_WINTON.glb"
+  },
+  {
+    "id": 21,
+    "name": "AVENTA",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_AVENTA.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_AVENTA.glb"
+  },
+  {
+    "id": 22,
+    "name": "AVENTA 3Str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_AVENTA_3Str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_AVENTA_3Str.glb"
+  },
+  {
+    "id": 23,
+    "name": "AVENTA 4Str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_AVENTA_4Str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_AVENTA_4Str.glb"
+  },
+  {
+    "id": 24,
+    "name": "AVENTA CT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_AVENTA_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_AVENTA_CT.glb"
+  },
+  {
+    "id": 25,
+    "name": "BUTTON MUSHROOM Big",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_BUTTON_MUSHROOM_Big.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_BUTTON_MUSHROOM_Big.glb"
+  },
+  {
+    "id": 26,
+    "name": "BUTTON MUSHROOM Small",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_BUTTON_MUSHROOM_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_BUTTON_MUSHROOM_Small.glb"
+  },
+  {
+    "id": 27,
+    "name": "Candy Pop Arm Chair",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Candy_Pop_Arm_Chair.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Candy_Pop_Arm_Chair.glb"
+  },
+  {
+    "id": 28,
+    "name": "Crazy Daisy 1 Seater",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Crazy_Daisy_1_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Crazy_Daisy_1_Seater.glb"
+  },
+  {
+    "id": 29,
+    "name": "Crazy Daisy 2.5 Seater",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Crazy_Daisy_2.5_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Crazy_Daisy_2.5_Seater.glb"
+  },
+  {
+    "id": 30,
+    "name": "Crazy Daisy 3 Seater",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Crazy_Daisy_3_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Crazy_Daisy_3_Seater.glb"
+  },
+  {
+    "id": 31,
+    "name": "Crazy daisy",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Crazy_daisy.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Crazy_daisy.glb"
+  },
+  {
+    "id": 32,
+    "name": "FLEN 1.5STR W O ARM",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_FLEN_1.5STR_W_O_ARM.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_FLEN_1.5STR_W_O_ARM.glb"
+  },
+  {
+    "id": 33,
+    "name": "FLEN 1STR",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_FLEN_1STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_FLEN_1STR.glb"
+  },
+  {
+    "id": 34,
+    "name": "FLEN 2STR",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_FLEN_2STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_FLEN_2STR.glb"
+  },
+  {
+    "id": 35,
+    "name": "Flen 3STR",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Flen_3STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Flen_3STR.glb"
+  },
+  {
+    "id": 36,
+    "name": "GRAND THEORY 2 DC",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_GRAND_THEORY_2_DC.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_GRAND_THEORY_2_DC.glb"
+  },
+  {
+    "id": 37,
+    "name": "GRAND THEORY 2 DT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_GRAND_THEORY_2_DT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_GRAND_THEORY_2_DT.glb"
+  },
+  {
+    "id": 38,
+    "name": "ISLAND IN THE STREAM",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_ISLAND IN THE STREAM.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_ISLAND IN THE STREAM.glb"
+  },
+  {
+    "id": 39,
+    "name": "Illusion",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Illusion.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Illusion.glb"
+  },
+  {
+    "id": 40,
+    "name": "OCEANIC BLOOM BIG MEDIUM",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_OCEANIC_BLOOM_BIG_MEDIUM.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_OCEANIC_BLOOM_BIG_MEDIUM.glb"
+  },
+  {
+    "id": 41,
+    "name": "POPPY BUDS A",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_POPPY_BUDS_A.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_POPPY_BUDS_A.glb"
+  },
+  {
+    "id": 42,
+    "name": "POPPY BUDS B",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_POPPY_BUDS_B.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_POPPY_BUDS_B.glb"
+  },
+  {
+    "id": 43,
+    "name": "POPPY BUDS C",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_POPPY_BUDS_C.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_POPPY_BUDS_C.glb"
+  },
+  {
+    "id": 44,
+    "name": "ZIPPO",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_ZIPPO.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_ZIPPO.glb"
+  },
+  {
+    "id": 45,
+    "name": "BERLIN 3STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_BERLIN_3STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_BERLIN_3STR.glb"
+  },
+  {
+    "id": 46,
+    "name": "BERLIN 4STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_BERLIN_4STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_BERLIN_4STR.glb"
+  },
+  {
+    "id": 47,
+    "name": "BERLIN LH-RH 3STR With Terminal",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_BERLIN_LH-RH_3STR_With_Terminal.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_BERLIN_LH-RH_3STR_With_Terminal.glb"
+  },
+  {
+    "id": 48,
+    "name": "BERLIN LH RH",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_BERLIN_LH_RH.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_BERLIN_LH_RH.glb"
+  },
+  {
+    "id": 49,
+    "name": "DORTMUND 1.5 STR WITHOUT ARM",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND_1.5 STR_WITHOUT_ARM.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND_1.5 STR_WITHOUT_ARM.glb"
+  },
+  {
+    "id": 50,
+    "name": "DORTMUND Puffee",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND_Puffee.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND_Puffee.glb"
+  },
+  {
+    "id": 51,
+    "name": "DORTMUND RH-LH 1.5 STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND_RH-LH_1.5_STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND_RH-LH_1.5_STR.glb"
+  },
+  {
+    "id": 52,
+    "name": "DORTMUND RH-LH Terminal with side Table",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND_RH-LH_Terminal_with_side_Table.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND_RH-LH_Terminal_with_side_Table.glb"
+  },
+  {
+    "id": 53,
+    "name": "DORTMUND L Shape",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND__L_Shape.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND__L_Shape.glb"
+  },
+  {
+    "id": 54,
+    "name": "DORTMUND ROMA",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/ST_HILKER_DORTMUND__ROMA.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND__ROMA.glb"
+  },
+  {
+    "id": 55,
+    "name": "Berlin",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Berlin.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Berlin.glb"
+  },
+  {
+    "id": 56,
+    "name": "Berlin CT",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Berlin_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Berlin_CT.glb"
+  },
+  {
+    "id": 57,
+    "name": "Stuttgard 2STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Stuttgard_2STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Stuttgard_2STR.glb"
+  },
+  {
+    "id": 58,
+    "name": "Stuttgard 3STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Stuttgard_3STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Stuttgard_3STR.glb"
+  },
+  {
+    "id": 59,
+    "name": "Stuttgard 3STR LH-RH",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Stuttgard_3STR_LH-RH.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Stuttgard_3STR_LH-RH.glb"
+  }
+]
