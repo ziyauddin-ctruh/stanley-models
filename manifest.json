@@ -70,7 +70,12 @@
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_CT_2.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_CT_2.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_CT_2.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C7"
+      }
+    }
   },
   {
     "id": 65,
@@ -78,6 +83,17 @@
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Dusseldorf_CT.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Dusseldorf_CT.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Dusseldorf_CT.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Sponge Cake"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2",
+        "swap_Veener_0": "V1"
+      }
+    }
   }
 ]
