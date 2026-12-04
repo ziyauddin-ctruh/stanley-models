@@ -50,7 +50,19 @@
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Ben.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Ben.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Ben.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Atelier Weave",
+          "material": "Gallery White"
+        },
+        {
+          "collection": "Euro Napa",
+          "material": "Dark Earth"
+        }
+      ]
+    }
   },
   {
     "id": 64,
