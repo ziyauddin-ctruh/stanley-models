@@ -1,13 +1,5 @@
 [
   {
-    "id": 1,
-    "name": "AUBREY 1STR",
-    "brand": "SBH",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/SBH_AUBREY_1STR.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/SBH_AUBREY_1STR.glb"
-  },
-  {
     "id": 60,
     "name": "Adam",
     "brand": "SBH",
@@ -40,11 +32,19 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Ben.glb"
   },
   {
-    "id": 57,
-    "name": "Stuttgard 2STR",
+    "id": 64,
+    "name": "CT 2",
     "brand": "St_Hilker",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Stuttgard_2STR.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Stuttgard_2STR.glb"
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_CT_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_CT_2.glb"
+  },
+  {
+    "id": 65,
+    "name": "Dusseldorf CT",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Dusseldorf_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Dusseldorf_CT.glb"
   }
 ]
