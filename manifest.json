@@ -32,12 +32,28 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_AUBREY_3STR.glb"
   },
   {
+    "id": 60,
+    "name": "Adam",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Adam.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Adam.glb"
+  },
+  {
     "id": 4,
     "name": "Allora",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Allora.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Allora.glb"
+  },
+  {
+    "id": 61,
+    "name": "Angel",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SBH_Angel.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SBH_Angel.glb"
   },
   {
     "id": 5,
@@ -352,6 +368,14 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_POPPY_BUDS_C.glb"
   },
   {
+    "id": 62,
+    "name": "Rollo 2",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/SLN_Rollo_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/SLN_Rollo_2.glb"
+  },
+  {
     "id": 44,
     "name": "ZIPPO",
     "brand": "SLN",
@@ -440,6 +464,14 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/ST_HILKER_DORTMUND__ROMA.glb"
   },
   {
+    "id": 63,
+    "name": "Ben",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Ben.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Ben.glb"
+  },
+  {
     "id": 55,
     "name": "Berlin",
     "brand": "St_Hilker",
@@ -454,6 +486,22 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Berlin_CT.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Berlin_CT.glb"
+  },
+  {
+    "id": 64,
+    "name": "CT 2",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_CT_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_CT_2.glb"
+  },
+  {
+    "id": 65,
+    "name": "Dusseldorf CT",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/thumbnails/St_Hilker_Dusseldorf_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/main/models/St_Hilker_Dusseldorf_CT.glb"
   },
   {
     "id": 57,
