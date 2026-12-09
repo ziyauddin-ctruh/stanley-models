@@ -51,7 +51,7 @@
     "presets": {
       "surfaces": {
         "swap_ceramic_0": "C1",
-        "swap_pvd_0": "M_PVD11"
+        "swap_pvd_0": "M_PVD10"
       }
     },
     "variants": [
@@ -68,7 +68,7 @@
     "presets": {
       "surfaces": {
         "swap_ceramic_0": "C1",
-        "swap_pvd_0": "M_PVD11"
+        "swap_pvd_0": "M_PVD10"
       }
     },
     "variants": [
