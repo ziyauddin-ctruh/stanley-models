@@ -4,8 +4,8 @@
     "name": "Adam",
     "brand": "SBH",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/SBH_Adam.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/SBH_Adam.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Adam.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Adam.glb",
     "presets": {
       "upholstery": {
         "collection": "Euro Napa",
@@ -18,8 +18,8 @@
     "name": "Angel",
     "brand": "SBH",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/SBH_Angel.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/SBH_Angel.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Angel.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Angel.glb",
     "presets": {
       "upholstery": {
         "collection": "Scandinavia Max",
@@ -28,12 +28,182 @@
     }
   },
   {
+    "id": 66,
+    "name": "Celestial",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Celestial.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Celestial.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
+    "id": 67,
+    "name": "Eggsightment CT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_EGGSIGHTMENT_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_EGGSIGHTMENT_CT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD11"
+      }
+    },
+    "variants": [
+      68
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Eggsightment Small",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_EGGSIGHTMENT_SMALL.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_EGGSIGHTMENT_SMALL.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD11"
+      }
+    },
+    "variants": [
+      67
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Over Hang CT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Over Hang CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Over Hang CT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      70,
+      71
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Over Hang 1",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Over_Hang_1.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Over_Hang_1.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      69,
+      71
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Over Hang 2",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Over_Hang_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Over_Hang_2.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      69,
+      70
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Pebbles Medium",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Pebble_Medium.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Pebble_Medium.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      73,
+      74
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Pebbles Small",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Pebble_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Pebble_Small.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      72,
+      74
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Pebbles Standard",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Pebble_Standard.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Pebble_Standard.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      72,
+      73
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Polygon",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Polygon.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Polygon.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
     "id": 62,
     "name": "Rollo 2",
     "brand": "SLN",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/SLN_Rollo_2.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/SLN_Rollo_2.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Rollo_2.glb",
     "presets": {
       "upholstery": {
         "collection": "Cloud",
@@ -49,8 +219,8 @@
     "name": "Ben",
     "brand": "St_Hilker",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Ben.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Ben.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Ben.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/St_Hilker_Ben.glb",
     "presets": {
       "upholstery": [
         {
@@ -69,8 +239,8 @@
     "name": "CT 2",
     "brand": "St_Hilker",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_CT_2.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_CT_2.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_CT_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/St_Hilker_CT_2.glb",
     "presets": {
       "surfaces": {
         "swap_ceramic_0": "C7"
@@ -82,8 +252,8 @@
     "name": "Dusseldorf CT",
     "brand": "St_Hilker",
     "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/thumbnails/St_Hilker_Dusseldorf_CT.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat/models/St_Hilker_Dusseldorf_CT.glb",
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Dusseldorf_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/St_Hilker_Dusseldorf_CT.glb",
     "presets": {
       "upholstery": {
         "collection": "Scandinavia Max",

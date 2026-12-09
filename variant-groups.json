@@ -1,1 +1,16 @@
-[]
+[
+  [
+    "SLN_EGGSIGHTMENT_CT.glb",
+    "SLN_EGGSIGHTMENT_SMALL.glb"
+  ],
+  [
+    "SLN_Over Hang CT.glb",
+    "SLN_Over_Hang_1.glb",
+    "SLN_Over_Hang_2.glb"
+  ],
+  [
+    "SLN_Pebble_Medium.glb",
+    "SLN_Pebble_Small.glb",
+    "SLN_Pebble_Standard.glb"
+  ]
+]
