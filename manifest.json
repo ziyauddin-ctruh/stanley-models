@@ -1,15 +1,24 @@
 [
   {
     "id": 0,
-    "name": "ABBA",
+    "name": "Abba 2",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_ABBA.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_ABBA.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_ABBA.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Atelier Weave",
+        "material": "Silver Fog"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 1,
-    "name": "AUBREY 1STR",
+    "name": "Aubrey 1 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_AUBREY_1STR.webp",
@@ -17,11 +26,17 @@
     "variants": [
       2,
       3
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Sponge Cake"
+      }
+    }
   },
   {
     "id": 2,
-    "name": "AUBREY 2STR",
+    "name": "Aubrey 2 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_AUBREY_2STR.webp",
@@ -29,11 +44,17 @@
     "variants": [
       1,
       3
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Sponge Cake"
+      }
+    }
   },
   {
     "id": 3,
-    "name": "AUBREY 3STR",
+    "name": "Aubrey 3 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_AUBREY_3STR.webp",
@@ -41,7 +62,13 @@
     "variants": [
       1,
       2
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Sponge Cake"
+      }
+    }
   },
   {
     "id": 60,
@@ -63,7 +90,13 @@
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Allora.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Allora.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Allora.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Atelier Weave",
+        "material": "Deep Teal"
+      }
+    }
   },
   {
     "id": 61,
@@ -81,7 +114,7 @@
   },
   {
     "id": 5,
-    "name": "ELENA 1 Seater",
+    "name": "Elena 1 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_ELENA_1_Seater.webp",
@@ -89,11 +122,17 @@
     "variants": [
       6,
       7
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Cranberry Zinc"
+      }
+    }
   },
   {
     "id": 6,
-    "name": "ELENA 2 Seater",
+    "name": "Elena 2 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_ELENA_2_Seater.webp",
@@ -101,11 +140,17 @@
     "variants": [
       5,
       7
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Cranberry Zinc"
+      }
+    }
   },
   {
     "id": 7,
-    "name": "ELENA 3 Seater",
+    "name": "Elena 3 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_ELENA_3_Seater.webp",
@@ -113,7 +158,13 @@
     "variants": [
       5,
       6
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Cranberry Zinc"
+      }
+    }
   },
   {
     "id": 8,
@@ -121,11 +172,26 @@
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Gloria Low Back.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Gloria Low Back.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Gloria Low Back.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 85"
+        },
+        {
+          "collection": "Atelier Weave",
+          "material": "Silver Fog"
+        }
+      ],
+      "surfaces": {
+        "swap_ss_0": "M_SS2"
+      }
+    }
   },
   {
     "id": 9,
-    "name": "HUDSON 1 Seater",
+    "name": "Hudson 1 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_1_Seater.webp",
@@ -137,11 +203,20 @@
       13,
       14,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 10,
-    "name": "HUDSON 2.5 Seater",
+    "name": "Hudson 2.5 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_2.5_Seater.webp",
@@ -153,11 +228,20 @@
       13,
       14,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 11,
-    "name": "HUDSON 2 Seater",
+    "name": "Hudson 2 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_2_Seater.webp",
@@ -169,11 +253,20 @@
       13,
       14,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 12,
-    "name": "HUDSON 3 Seater",
+    "name": "Hudson 3 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_3_Seater.webp",
@@ -185,11 +278,20 @@
       13,
       14,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 13,
-    "name": "HUDSON 4 Seater",
+    "name": "Hudson 4 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_4_Seater.webp",
@@ -201,11 +303,20 @@
       12,
       14,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 14,
-    "name": "HUDSON DAYBED",
+    "name": "Hudson Daybed",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_DAYBED.webp",
@@ -217,11 +328,20 @@
       12,
       13,
       15
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 15,
-    "name": "HUDSON L SHAPE",
+    "name": "Hudson L Shape",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_HUDSON_L_SHAPE.webp",
@@ -233,11 +353,20 @@
       12,
       13,
       14
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Wallstreet Grey"
+      },
+      "surfaces": {
+        "swap_paint_0": "M3"
+      }
+    }
   },
   {
     "id": 16,
-    "name": "Leon 1 SEATER",
+    "name": "Leon 1 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Leon_1_SEATER.webp",
@@ -245,11 +374,20 @@
     "variants": [
       17,
       18
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ss_0": "M_SS2"
+      }
+    }
   },
   {
     "id": 17,
-    "name": "Leon 2 SEATER",
+    "name": "Leon 2 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Leon_2_SEATER.webp",
@@ -257,11 +395,20 @@
     "variants": [
       16,
       18
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ss_0": "M_SS2"
+      }
+    }
   },
   {
     "id": 18,
-    "name": "Leon 3 SEATER",
+    "name": "Leon 3 Seater",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Leon_3_SEATER.webp",
@@ -269,27 +416,51 @@
     "variants": [
       16,
       17
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ss_0": "M_SS2"
+      }
+    }
   },
   {
     "id": 19,
-    "name": "RIVA",
+    "name": "Riva",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_RIVA.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_RIVA.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_RIVA.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 48"
+      }
+    }
   },
   {
     "id": 20,
-    "name": "WINTON",
+    "name": "Winton",
     "brand": "SBH",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_WINTON.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_WINTON.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_WINTON.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Atelier Weave",
+        "material": "Gallery White"
+      },
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   },
   {
     "id": 21,
-    "name": "AVENTA",
+    "name": "Aventa",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA.webp",
@@ -297,11 +468,21 @@
     "variants": [
       22,
       23
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C3",
+        "swap_pvd_0": "M_PVD14"
+      }
+    }
   },
   {
     "id": 22,
-    "name": "AVENTA 3Str",
+    "name": "Aventa 3 Seater",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA_3Str.webp",
@@ -309,11 +490,21 @@
     "variants": [
       21,
       23
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C3",
+        "swap_pvd_0": "M_PVD14"
+      }
+    }
   },
   {
     "id": 23,
-    "name": "AVENTA 4Str",
+    "name": "Aventa 4 Seater",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA_4Str.webp",
@@ -321,37 +512,87 @@
     "variants": [
       21,
       22
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C3",
+        "swap_pvd_0": "M_PVD14"
+      }
+    }
   },
   {
     "id": 24,
-    "name": "AVENTA CT",
+    "name": "Aventa CT",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA_CT.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_AVENTA_CT.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_AVENTA_CT.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Fossil Grey"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C3",
+        "swap_pvd_0": "M_PVD14"
+      }
+    }
   },
   {
     "id": 25,
-    "name": "BUTTON MUSHROOM Big",
+    "name": "Button Mushroom Big",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_BUTTON_MUSHROOM_Big.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_BUTTON_MUSHROOM_Big.glb",
     "variants": [
       26
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 61"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 63"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C5"
+      }
+    }
   },
   {
     "id": 26,
-    "name": "BUTTON MUSHROOM Small",
+    "name": "Button Mushroom Small",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_BUTTON_MUSHROOM_Small.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_BUTTON_MUSHROOM_Small.glb",
     "variants": [
       25
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 61"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 63"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C5"
+      }
+    }
   },
   {
     "id": 27,
@@ -359,7 +600,16 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Candy_Pop_Arm_Chair.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Candy_Pop_Arm_Chair.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Candy_Pop_Arm_Chair.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Dark Knight"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD12"
+      }
+    }
   },
   {
     "id": 66,
@@ -385,7 +635,22 @@
     "variants": [
       29,
       30
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Napa",
+          "material": "Designer Grey"
+        },
+        {
+          "collection": "Atelier Weave",
+          "material": "Silver Fog"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3"
+      }
+    }
   },
   {
     "id": 29,
@@ -397,7 +662,22 @@
     "variants": [
       28,
       30
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Napa",
+          "material": "Designer Grey"
+        },
+        {
+          "collection": "Atelier Weave",
+          "material": "Silver Fog"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3"
+      }
+    }
   },
   {
     "id": 30,
@@ -409,15 +689,45 @@
     "variants": [
       28,
       29
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Napa",
+          "material": "Designer Grey"
+        },
+        {
+          "collection": "Atelier Weave",
+          "material": "Silver Fog"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3"
+      }
+    }
   },
   {
     "id": 31,
-    "name": "Crazy daisy",
+    "name": "Crazy Daisy Arm Chair",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Crazy_daisy.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Crazy_daisy.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Crazy_daisy.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Atelier Weave",
+          "material": "Silver Fog"
+        },
+        {
+          "collection": "Tuscana Nova",
+          "material": "Mountain Haze"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD16"
+      }
+    }
   },
   {
     "id": 76,
@@ -469,7 +779,7 @@
   },
   {
     "id": 32,
-    "name": "FLEN 1.5STR W O ARM",
+    "name": "Flen 1.5 Seater Without Arm",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_FLEN_1.5STR_W_O_ARM.webp",
@@ -478,11 +788,21 @@
       33,
       34,
       35
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 02"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 33,
-    "name": "FLEN 1STR",
+    "name": "Flen 1 Seater",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_FLEN_1STR.webp",
@@ -491,11 +811,21 @@
       32,
       34,
       35
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 02"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 34,
-    "name": "FLEN 2STR",
+    "name": "Flen 2 Seater",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_FLEN_2STR.webp",
@@ -504,7 +834,17 @@
       32,
       33,
       35
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 02"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 77,
@@ -542,7 +882,7 @@
   },
   {
     "id": 35,
-    "name": "Flen 3STR",
+    "name": "Flen 3 Seater",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Flen_3STR.webp",
@@ -551,23 +891,52 @@
       32,
       33,
       34
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 02"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 36,
-    "name": "GRAND THEORY 2 DC",
+    "name": "Grand Theory 2 Dining Chair",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_GRAND_THEORY_2_DC.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DC.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DC.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Atelier Weave",
+        "material": "River Pebble"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD9"
+      }
+    }
   },
   {
     "id": 37,
-    "name": "GRAND THEORY 2 DT",
+    "name": "Grand Theory 2 Dining Table",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_GRAND_THEORY_2_DT.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DT.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DT.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 23"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C2",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 79,
@@ -627,11 +996,21 @@
   },
   {
     "id": 38,
-    "name": "ISLAND IN THE STREAM",
+    "name": "Island In The Stream",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ISLAND IN THE STREAM.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ISLAND IN THE STREAM.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ISLAND IN THE STREAM.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Classic",
+        "material": "Grey New"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C5",
+        "swap_pvd_0": "M_PVD7"
+      }
+    }
   },
   {
     "id": 39,
@@ -639,7 +1018,13 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Illusion.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Illusion.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Illusion.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_pvd_0": "M_PVD13"
+      }
+    }
   },
   {
     "id": 82,
@@ -672,11 +1057,20 @@
   },
   {
     "id": 40,
-    "name": "OCEANIC BLOOM BIG MEDIUM",
+    "name": "Oceanic Bloom",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_OCEANIC_BLOOM_BIG_MEDIUM.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_OCEANIC_BLOOM_BIG_MEDIUM.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_OCEANIC_BLOOM_BIG_MEDIUM.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Bedford Brown"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C2"
+      }
+    }
   },
   {
     "id": 84,
@@ -788,7 +1182,7 @@
   },
   {
     "id": 41,
-    "name": "POPPY BUDS A",
+    "name": "Poppy Buds A",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_A.webp",
@@ -796,11 +1190,27 @@
     "variants": [
       42,
       43
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 02"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 47"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 42,
-    "name": "POPPY BUDS B",
+    "name": "Poppy Buds B",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_B.webp",
@@ -808,11 +1218,27 @@
     "variants": [
       41,
       43
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 02"
+        },
+        {
+          "collection": "Euro Napa",
+          "material": "Ivy"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 43,
-    "name": "POPPY BUDS C",
+    "name": "Poppy Buds C",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_C.webp",
@@ -820,7 +1246,23 @@
     "variants": [
       41,
       42
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 02"
+        },
+        {
+          "collection": "Euro Napa",
+          "material": "Glade"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 72,
@@ -1035,15 +1477,24 @@
   },
   {
     "id": 44,
-    "name": "ZIPPO",
+    "name": "Zippo",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ZIPPO.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ZIPPO.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ZIPPO.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 44"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD9"
+      }
+    }
   },
   {
     "id": 45,
-    "name": "BERLIN 3STR",
+    "name": "Berlin 3 Seater",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_BERLIN_3STR.webp",
@@ -1054,11 +1505,22 @@
       46,
       47,
       48
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 46,
-    "name": "BERLIN 4STR",
+    "name": "Berlin 4 Seater",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_BERLIN_4STR.webp",
@@ -1069,11 +1531,22 @@
       45,
       47,
       48
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 47,
-    "name": "BERLIN LH-RH 3STR With Terminal",
+    "name": "Berlin LH-RH 3 Seater With Terminal",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_BERLIN_LH-RH_3STR_With_Terminal.webp",
@@ -1084,11 +1557,22 @@
       45,
       46,
       48
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 48,
-    "name": "BERLIN LH RH",
+    "name": "Berlin LH-RH",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_BERLIN_LH_RH.webp",
@@ -1099,11 +1583,22 @@
       45,
       46,
       47
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 49,
-    "name": "DORTMUND 1.5 STR WITHOUT ARM",
+    "name": "Dortmund 1.5 Seater Without Arm",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND_1.5 STR_WITHOUT_ARM.webp",
@@ -1114,11 +1609,21 @@
       53,
       50,
       54
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 50,
-    "name": "DORTMUND Puffee",
+    "name": "Dortmund Puffee",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND_Puffee.webp",
@@ -1129,11 +1634,21 @@
       52,
       53,
       54
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 51,
-    "name": "DORTMUND RH-LH 1.5 STR",
+    "name": "Dortmund RH-LH 1.5 Seater",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND_RH-LH_1.5_STR.webp",
@@ -1144,11 +1659,21 @@
       53,
       50,
       54
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 52,
-    "name": "DORTMUND RH-LH Terminal with side Table",
+    "name": "Dortmund RH-LH Terminal With Side Table",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND_RH-LH_Terminal_with_side_Table.webp",
@@ -1159,11 +1684,21 @@
       53,
       50,
       54
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 53,
-    "name": "DORTMUND L Shape",
+    "name": "Dortmund L Shape",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND__L_Shape.webp",
@@ -1174,11 +1709,21 @@
       52,
       50,
       54
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 54,
-    "name": "DORTMUND ROMA",
+    "name": "Dortmund Roma",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_HILKER_DORTMUND__ROMA.webp",
@@ -1189,7 +1734,17 @@
       52,
       53,
       50
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   },
   {
     "id": 63,
@@ -1224,7 +1779,18 @@
       46,
       47,
       48
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 56,
@@ -1239,7 +1805,18 @@
       46,
       47,
       48
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1",
+        "swap_ceramic_0": "C1"
+      }
+    }
   },
   {
     "id": 64,
@@ -1275,7 +1852,7 @@
   },
   {
     "id": 57,
-    "name": "Stuttgard 2STR",
+    "name": "Stuttgard 2 Seater",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Stuttgard_2STR.webp",
@@ -1283,11 +1860,20 @@
     "variants": [
       58,
       59
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1"
+      }
+    }
   },
   {
     "id": 58,
-    "name": "Stuttgard 3STR",
+    "name": "Stuttgard 3 Seater",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Stuttgard_3STR.webp",
@@ -1295,11 +1881,20 @@
     "variants": [
       57,
       59
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1"
+      }
+    }
   },
   {
     "id": 59,
-    "name": "Stuttgard 3STR LH-RH",
+    "name": "Stuttgard 3 Seater LH-RH",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Stuttgard_3STR_LH-RH.webp",
@@ -1307,6 +1902,15 @@
     "variants": [
       57,
       58
-    ]
+    ],
+    "presets": {
+      "upholstery": {
+        "collection": "Scandinavia Max",
+        "material": "Taupe Rush"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1"
+      }
+    }
   }
 ]
