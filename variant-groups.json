@@ -82,5 +82,28 @@
     "SLN_Pebble_Medium.glb",
     "SLN_Pebble_Small.glb",
     "SLN_Pebble_Standard.glb"
+  ],
+  [
+    "SLN_Fleet_Foot_1.glb",
+    "SLN_Fleet_Foot_2.glb"
+  ],
+  [
+    "SLN_Grand_Theory_CT_1.glb",
+    "SLN_Grand_Theory_CT_2.glb"
+  ],
+  [
+    "SLN_Oblivious_CT.glb",
+    "SLN_Oblivious_ST_1.glb",
+    "SLN_Oblivious_ST_2.glb"
+  ],
+  [
+    "SLN_Spin_Big.glb",
+    "SLN_Spin_Medium.glb",
+    "SLN_Spin_Small.glb"
+  ],
+  [
+    "SLN_Surefooted_A.glb",
+    "SLN_Surefooted_B.glb",
+    "SLN_Surefooted_C.glb"
   ]
 ]

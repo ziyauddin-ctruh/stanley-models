@@ -420,6 +420,20 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Crazy_daisy.glb"
   },
   {
+    "id": 76,
+    "name": "Curiosity",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Curiosity.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Curiosity.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
     "id": 67,
     "name": "Eggsightment CT",
     "brand": "SLN",
@@ -493,6 +507,40 @@
     ]
   },
   {
+    "id": 77,
+    "name": "Fleet Foot 1",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Fleet_Foot_1.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Fleet_Foot_1.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_paint_0": "M3"
+      }
+    },
+    "variants": [
+      78
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Fleet Foot 2",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Fleet_Foot_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Fleet_Foot_2.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_paint_0": "M3"
+      }
+    },
+    "variants": [
+      77
+    ]
+  },
+  {
     "id": 35,
     "name": "Flen 3STR",
     "brand": "SLN",
@@ -522,6 +570,62 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DT.glb"
   },
   {
+    "id": 79,
+    "name": "Geo",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Geo.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Geo.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
+    "id": 80,
+    "name": "Grand Theory CT 1",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_CT_1.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand_Theory_CT_1.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Sand Motif"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      81
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Grand Theory CT 2",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_CT_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand_Theory_CT_2.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Sand Motif"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      80
+    ]
+  },
+  {
     "id": 38,
     "name": "ISLAND IN THE STREAM",
     "brand": "SLN",
@@ -538,12 +642,95 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Illusion.glb"
   },
   {
+    "id": 82,
+    "name": "Marmalade",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Marmalade.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Marmalade.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C9",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
+    "id": 83,
+    "name": "Neo",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Neo.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Neo.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2",
+        "swap_veener_0": "V1"
+      }
+    }
+  },
+  {
     "id": 40,
     "name": "OCEANIC BLOOM BIG MEDIUM",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_OCEANIC_BLOOM_BIG_MEDIUM.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_OCEANIC_BLOOM_BIG_MEDIUM.glb"
+  },
+  {
+    "id": 84,
+    "name": "Oblivious CT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oblivious_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oblivious_CT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      85,
+      86
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Oblivious ST 1",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oblivious_ST_1.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oblivious_ST_1.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      84,
+      86
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Oblivious ST 2",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oblivious_ST_2.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oblivious_ST_2.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      84,
+      85
+    ]
   },
   {
     "id": 69,
@@ -717,6 +904,132 @@
       },
       "surfaces": {
         "swap_pvd_0": "M_PVD2"
+      }
+    }
+  },
+  {
+    "id": 87,
+    "name": "Spin Big",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Spin_Big.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Spin_Big.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      88,
+      89
+    ]
+  },
+  {
+    "id": 88,
+    "name": "Spin Medium",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Spin_Medium.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Spin_Medium.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      87,
+      89
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Spin Small",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Spin_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Spin_Small.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      87,
+      88
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Sure Footed A",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Surefooted_A.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Surefooted_A.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      91,
+      92
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Sure Footed B",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Surefooted_B.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Surefooted_B.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      90,
+      92
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Sure Footed C",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Surefooted_C.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Surefooted_C.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      90,
+      91
+    ]
+  },
+  {
+    "id": 93,
+    "name": "Valantino CT",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Valentino CT .webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Valentino CT .glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Sea Coral"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
       }
     }
   },
