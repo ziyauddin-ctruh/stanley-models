@@ -911,14 +911,23 @@
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_GRAND_THEORY_2_DC.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_GRAND_THEORY_2_DC.glb",
     "presets": {
-      "upholstery": {
-        "collection": "Atelier Weave",
-        "material": "River Pebble"
-      },
+      "upholstery": [
+        {
+          "collection": "Euro Napa",
+          "material": "Smokey White"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 22"
+        }
+      ],
       "surfaces": {
-        "swap_pvd_0": "M_PVD9"
+        "swap_pvd_0": "M_PVD11"
       }
-    }
+    },
+    "variants": [
+      37
+    ]
   },
   {
     "id": 37,
@@ -936,7 +945,10 @@
         "swap_ceramic_0": "C2",
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "variants": [
+      36
+    ]
   },
   {
     "id": 79,
