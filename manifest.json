@@ -1924,5 +1924,14 @@
         "swap_paint_0": "M1"
       }
     }
+  },
+  {
+    "id": 94,
+    "name": "ROLLO Naveen",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ROLLO_Naveen.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ROLLO_Naveen.glb",
+    "hidden": true
   }
 ]
