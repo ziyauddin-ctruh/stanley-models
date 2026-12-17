@@ -1932,6 +1932,11 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ROLLO_Naveen.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ROLLO_Naveen.glb",
-    "hidden": true
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Napa",
+        "material": "Victoria Red"
+      }
+    }
   }
 ]
