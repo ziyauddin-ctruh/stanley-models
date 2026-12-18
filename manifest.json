@@ -1218,7 +1218,8 @@
         "swap_ceramic_0": "C1",
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "hidden": true
   },
   {
     "id": 42,
@@ -1246,7 +1247,8 @@
         "swap_ceramic_0": "C1",
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "hidden": true
   },
   {
     "id": 43,
@@ -1274,7 +1276,8 @@
         "swap_ceramic_0": "C1",
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "hidden": true
   },
   {
     "id": 72,
