@@ -2031,5 +2031,101 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 100,
+    "name": "Cologne WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Cologne_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Cologne_WIP.glb"
+  },
+  {
+    "id": 101,
+    "name": "Denver WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Denver_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Denver_WIP.glb"
+  },
+  {
+    "id": 102,
+    "name": "Eden WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Eden_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Eden_WIP.glb"
+  },
+  {
+    "id": 103,
+    "name": "Grand Derby WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Derby_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Derby_WIP.glb"
+  },
+  {
+    "id": 104,
+    "name": "Jade WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jade_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jade_WIP.glb"
+  },
+  {
+    "id": 105,
+    "name": "Grand Theory WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Theory_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Theory_WIP.glb"
+  },
+  {
+    "id": 106,
+    "name": "Jukebox WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jukebox_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jukebox_WIP.glb"
+  },
+  {
+    "id": 107,
+    "name": "Morgon WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Morgon_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Morgon_WIP.glb"
+  },
+  {
+    "id": 108,
+    "name": "Kimberly WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Kimberly_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Kimberly_WIP.glb"
+  },
+  {
+    "id": 109,
+    "name": "Rollo 3 ST WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo_3_ST_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Rollo_3_ST_WIP.glb"
+  },
+  {
+    "id": 110,
+    "name": "Oasis WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oasis_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oasis_WIP.glb"
+  },
+  {
+    "id": 111,
+    "name": "Visby WIP",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Visby_WIP.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Visby_WIP.glb"
   }
 ]
