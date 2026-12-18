@@ -540,7 +540,8 @@
         "swap_ceramic_0": "C3",
         "swap_pvd_0": "M_PVD14"
       }
-    }
+    },
+    "hidden": true
   },
   {
     "id": 25,
