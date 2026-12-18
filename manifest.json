@@ -1953,7 +1953,16 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Larvik.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Larvik.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Larvik.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 21"
+      },
+      "surfaces": {
+        "swap_Veener_0": "V1"
+      }
+    }
   },
   {
     "id": 97,
