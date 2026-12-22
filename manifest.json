@@ -540,8 +540,7 @@
         "swap_ceramic_0": "C3",
         "swap_pvd_0": "M_PVD14"
       }
-    },
-    "hidden": true
+    }
   },
   {
     "id": 25,
@@ -2138,8 +2137,7 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Cologne.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Cologne.glb",
-    "hidden": true
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Cologne.glb"
   },
   {
     "id": 113,
@@ -2174,8 +2172,7 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Derby.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Derby.glb",
-    "hidden": true
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Derby.glb"
   },
   {
     "id": 117,
