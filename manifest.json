@@ -2098,11 +2098,14 @@
   },
   {
     "id": 117,
-    "name": "Jade",
+    "name": "Jade 3 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jade.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jade.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jade.glb",
+    "variants": [
+      135
+    ]
   },
   {
     "id": 118,
@@ -2368,6 +2371,27 @@
     "variants": [
       115,
       133
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Jade 2.5 str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jade_2.5_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jade_2.5_str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Amore",
+        "material": "Amore 01"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1",
+        "swap_pvd_1": "M_PVD1"
+      }
+    },
+    "variants": [
+      117
     ]
   }
 ]
