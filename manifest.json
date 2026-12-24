@@ -2378,5 +2378,28 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 140,
+    "name": "Clavel Bed King",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Clavel_King.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Clavel_King.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD5"
+      }
+    }
   }
 ]
