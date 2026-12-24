@@ -2188,5 +2188,20 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 129,
+    "name": "Wedge",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Wedge.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Wedge.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C2",
+        "swap_paint_0": "M2",
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
