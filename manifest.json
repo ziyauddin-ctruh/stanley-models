@@ -2063,7 +2063,26 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Theory.glb",
     "variants": [
       133
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 12"
+        },
+        {
+          "collection": "Peach Melba",
+          "material": "Peach Melba 14"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 116,
