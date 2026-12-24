@@ -2429,7 +2429,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo 2_4 Seater.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Rollo 2_4 Seater.glb",
-    "hidden": true,
     "presets": {
       "upholstery": {
         "collection": "Scandinavia Max",
@@ -2451,7 +2450,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Ronda_2.5_Seater.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Ronda_2.5_Seater.glb",
-    "hidden": true,
     "presets": {
       "upholstery": {
         "collection": "Cashmere",
