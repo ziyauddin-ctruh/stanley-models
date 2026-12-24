@@ -2144,7 +2144,22 @@
     "variants": [
       137,
       138
-    ]
+    ],
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 35"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 28"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 122,
