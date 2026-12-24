@@ -459,29 +459,6 @@
     }
   },
   {
-    "id": 21,
-    "name": "Aventa",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_AVENTA.glb",
-    "variants": [
-      22,
-      23
-    ],
-    "presets": {
-      "upholstery": {
-        "collection": "Euro Napa",
-        "material": "Fossil Grey"
-      },
-      "surfaces": {
-        "swap_ceramic_0": "C3",
-        "swap_pvd_0": "M_PVD14"
-      }
-    },
-    "hidden": true
-  },
-  {
     "id": 22,
     "name": "Aventa 3 Seater",
     "brand": "SLN",
@@ -489,7 +466,6 @@
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA_3Str.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_AVENTA_3Str.glb",
     "variants": [
-      21,
       23
     ],
     "presets": {
@@ -511,7 +487,6 @@
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_AVENTA_4Str.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_AVENTA_4Str.glb",
     "variants": [
-      21,
       22
     ],
     "presets": {
@@ -1194,93 +1169,6 @@
     ]
   },
   {
-    "id": 41,
-    "name": "Poppy Buds A",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_A.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_POPPY_BUDS_A.glb",
-    "variants": [
-      42,
-      43
-    ],
-    "presets": {
-      "upholstery": [
-        {
-          "collection": "Cashmere",
-          "material": "Cashmere 02"
-        },
-        {
-          "collection": "Cashmere",
-          "material": "Cashmere 47"
-        }
-      ],
-      "surfaces": {
-        "swap_ceramic_0": "C1",
-        "swap_pvd_0": "M_PVD1"
-      }
-    },
-    "hidden": true
-  },
-  {
-    "id": 42,
-    "name": "Poppy Buds B",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_B.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_POPPY_BUDS_B.glb",
-    "variants": [
-      41,
-      43
-    ],
-    "presets": {
-      "upholstery": [
-        {
-          "collection": "Cashmere",
-          "material": "Cashmere 02"
-        },
-        {
-          "collection": "Euro Napa",
-          "material": "Ivy"
-        }
-      ],
-      "surfaces": {
-        "swap_ceramic_0": "C1",
-        "swap_pvd_0": "M_PVD1"
-      }
-    },
-    "hidden": true
-  },
-  {
-    "id": 43,
-    "name": "Poppy Buds C",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_C.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_POPPY_BUDS_C.glb",
-    "variants": [
-      41,
-      42
-    ],
-    "presets": {
-      "upholstery": [
-        {
-          "collection": "Cashmere",
-          "material": "Cashmere 02"
-        },
-        {
-          "collection": "Euro Napa",
-          "material": "Glade"
-        }
-      ],
-      "surfaces": {
-        "swap_ceramic_0": "C1",
-        "swap_pvd_0": "M_PVD1"
-      }
-    },
-    "hidden": true
-  },
-  {
     "id": 72,
     "name": "Pebbles Medium",
     "brand": "SLN",
@@ -1930,21 +1818,6 @@
     }
   },
   {
-    "id": 94,
-    "name": "ROLLO Naveen",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ROLLO_Naveen.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ROLLO_Naveen.glb",
-    "presets": {
-      "upholstery": {
-        "collection": "Euro Napa",
-        "material": "Victoria Red"
-      }
-    },
-    "hidden": true
-  },
-  {
     "id": 96,
     "name": "Larvik",
     "brand": "SLN",
@@ -2177,15 +2050,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Visby.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Visby.glb"
-  },
-  {
-    "id": 124,
-    "name": "Oasis Blend",
-    "brand": "SLN",
-    "configurable": true,
-    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oasis_Blend.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oasis_Blend.glb",
-    "hidden": true
   },
   {
     "id": 125,
