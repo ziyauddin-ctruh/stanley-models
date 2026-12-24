@@ -1940,7 +1940,8 @@
         "collection": "Euro Napa",
         "material": "Victoria Red"
       }
-    }
+    },
+    "hidden": true
   },
   {
     "id": 96,
