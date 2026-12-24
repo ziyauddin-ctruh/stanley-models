@@ -1981,7 +1981,10 @@
       "surfaces": {
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "variants": [
+      136
+    ]
   },
   {
     "id": 98,
@@ -2392,6 +2395,32 @@
     },
     "variants": [
       117
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Lavinia 1 str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Lavinia_1_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Lavinia_1_str.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 02"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      97
     ]
   }
 ]
