@@ -2041,7 +2041,10 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Denver.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Denver.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Denver.glb",
+    "variants": [
+      131
+    ]
   },
   {
     "id": 114,
@@ -2218,5 +2221,43 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 131,
+    "name": "Denver 3 Str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Denver_3_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Denver_3_str.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 01"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 58"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
+        },
+        {
+          "collection": "Classic",
+          "material": "Bamboo"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      113
+    ]
   }
 ]
