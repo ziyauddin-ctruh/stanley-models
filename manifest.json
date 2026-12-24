@@ -1893,7 +1893,7 @@
   },
   {
     "id": 99,
-    "name": "Ronda",
+    "name": "Ronda 3 Str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Ronda.webp",
@@ -1906,7 +1906,10 @@
       "surfaces": {
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "variants": [
+      142
+    ]
   },
   {
     "id": 112,
@@ -2439,6 +2442,27 @@
     "variants": [
       62,
       122
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Ronda 2.5 Str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Ronda_2.5_Seater.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Ronda_2.5_Seater.glb",
+    "hidden": true,
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 27"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      99
     ]
   }
 ]
