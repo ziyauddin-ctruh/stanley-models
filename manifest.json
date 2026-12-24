@@ -2060,7 +2060,10 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Theory.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Theory.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand Theory.glb",
+    "variants": [
+      133
+    ]
   },
   {
     "id": 116,
@@ -2287,6 +2290,32 @@
     },
     "variants": [
       116
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Grand Theory 1 str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_1_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Grand_Theory_1_str.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 12"
+        },
+        {
+          "collection": "Peach Melba",
+          "material": "Peach Melba 14"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      115
     ]
   }
 ]
