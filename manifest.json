@@ -2136,13 +2136,14 @@
   },
   {
     "id": 121,
-    "name": "Oasis",
+    "name": "Oasis 2.5 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oasis.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oasis.glb",
     "variants": [
-      137
+      137,
+      138
     ]
   },
   {
@@ -2450,7 +2451,36 @@
       }
     },
     "variants": [
-      121
+      121,
+      138
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Oasis 3 str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oasis_3_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oasis_3_str.glb",
+    "hidden": true,
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 35"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 28"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      121,
+      137
     ]
   }
 ]
