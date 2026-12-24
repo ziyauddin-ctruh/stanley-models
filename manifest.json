@@ -2174,5 +2174,19 @@
         "swap_ceramic_0": "C7"
       }
     }
+  },
+  {
+    "id": 128,
+    "name": "Steps",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Steps.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Steps.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C7",
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
