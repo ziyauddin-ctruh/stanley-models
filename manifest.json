@@ -3294,5 +3294,22 @@
         "material": "Cashmere 02"
       }
     }
+  },
+  {
+    "id": 185,
+    "name": "Rollo 1 3str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo 1_3str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Rollo 1_3str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cloud",
+        "material": "Mango Mist"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
