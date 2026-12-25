@@ -1525,11 +1525,10 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
         "swap_veener_0": "V1"
       }
     }
@@ -1550,11 +1549,10 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
         "swap_veener_0": "V1"
       }
     }
@@ -1575,11 +1573,10 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
         "swap_veener_0": "V1"
       }
     }
@@ -1600,11 +1597,11 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
+        "swap_paint_0": "M2",
         "swap_veener_0": "V1"
       }
     }
@@ -1625,11 +1622,11 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
+        "swap_paint_0": "M2",
         "swap_veener_0": "V1"
       }
     }
@@ -1650,12 +1647,11 @@
     ],
     "presets": {
       "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
+        "collection": "Cabana",
+        "material": "Cabana 02"
       },
       "surfaces": {
-        "swap_paint_0": "M1",
-        "swap_veener_0": "V1"
+        "swap_paint_0": "M2"
       }
     }
   },
