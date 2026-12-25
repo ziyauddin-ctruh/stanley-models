@@ -2053,7 +2053,23 @@
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jukebox.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jukebox.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jukebox.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 86"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ]
+    },
+    "variants": [
+      166,
+      167
+    ]
   },
   {
     "id": 121,
@@ -2856,6 +2872,94 @@
     "variants": [
       161,
       162
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Little Pug",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Little_Pug.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Little_Pug.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Classic",
+          "material": "Green"
+        },
+        {
+          "collection": "Classic",
+          "material": "Bamboo"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
+  },
+  {
+    "id": 165,
+    "name": "Tycoon Junior",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Tycoon_Junior.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Tycoon_Junior.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 31"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD3"
+      }
+    }
+  },
+  {
+    "id": 166,
+    "name": "Jukebox 1 Str WO Armrest",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jukebox_1_Str_WO Armrest.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jukebox_1_Str_WO Armrest.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 86"
+      }
+    },
+    "variants": [
+      120,
+      167
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Jukebox 1Str with Armrest",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SNL_Jukebox_1Str with Armrest.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SNL_Jukebox_1Str with Armrest.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 86"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ]
+    },
+    "variants": [
+      120,
+      166
     ]
   }
 ]
