@@ -2650,5 +2650,175 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 154,
+    "name": "Overhang CT",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Overhang_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Overhang_CT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      155
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Overhang ST Set",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Overhang_ST_Set.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Overhang_ST_Set.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_ss_0": "M_SS1"
+      }
+    },
+    "variants": [
+      154
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Pebble Medium",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Pebble_Medium.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Pebble_Medium.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      157,
+      158
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Pebble Small",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Pebble_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Pebble_Small.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      156,
+      158
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Pebble Standard",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Pebble_Standard.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Pebble_Standard.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      156,
+      157
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Spin",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Spin.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Spin.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
+    "id": 160,
+    "name": "Polygon",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Polygon.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Polygon.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
+  },
+  {
+    "id": 161,
+    "name": "Surefooted ST",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Surefooted_ST.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Surefooted_ST.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M3"
+      }
+    },
+    "variants": [
+      162,
+      163
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Surefooted Medium",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Surefooted_Medium.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Surefooted_Medium.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M3"
+      }
+    },
+    "variants": [
+      161,
+      163
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Surefooted Small",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Surefooted_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Surefooted_Small.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_ss_0": "M3"
+      }
+    },
+    "variants": [
+      161,
+      162
+    ]
   }
 ]

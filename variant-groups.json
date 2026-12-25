@@ -152,5 +152,19 @@
     "SBH_EGGSIGHTMENT_SET.glb",
     "SBH_EGGSIGHTMENT_SMALL.glb",
     "SBH_EGGSIGHTMENT_CT.glb"
+  ],
+  [
+    "SBH_Overhang_CT.glb",
+    "SBH_Overhang_ST_Set.glb"
+  ],
+  [
+    "SBH_Pebble_Medium.glb",
+    "SBH_Pebble_Small.glb",
+    "SBH_Pebble_Standard.glb"
+  ],
+  [
+    "SBH_Surefooted_ST.glb",
+    "SBH_Surefooted_Medium.glb",
+    "SBH_Surefooted_Small.glb"
   ]
 ]
