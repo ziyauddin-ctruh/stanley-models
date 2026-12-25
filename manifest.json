@@ -721,7 +721,7 @@
   },
   {
     "id": 67,
-    "name": "Eggsightment CT",
+    "name": "Eggsightment Big",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_EGGSIGHTMENT_CT.webp",
@@ -1932,7 +1932,7 @@
   },
   {
     "id": 114,
-    "name": "Eden",
+    "name": "Eden 4 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Eden.webp",
@@ -1971,7 +1971,7 @@
   },
   {
     "id": 116,
-    "name": "Grand Derby 3Str",
+    "name": "Grand-Derby 3Str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Derby.webp",
@@ -2198,7 +2198,7 @@
   },
   {
     "id": 132,
-    "name": "Grand Derby 2.5 str",
+    "name": "Grand-Derby 2.5 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Derby_2.5_str.webp",
