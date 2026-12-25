@@ -2961,5 +2961,28 @@
       120,
       166
     ]
+  },
+  {
+    "id": 168,
+    "name": "Tuxedo king",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Tuxedo_king.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Tuxedo_king.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Beyond",
+          "material": "Beyond 09"
+        },
+        {
+          "collection": "Beyond",
+          "material": "Beyond 07"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
