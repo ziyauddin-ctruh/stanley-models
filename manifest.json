@@ -3466,5 +3466,13 @@
         "swap_ss_0": "M_SS1"
       }
     }
+  },
+  {
+    "id": 195,
+    "name": "Cute",
+    "brand": "SBH",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Cute.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Cute.glb"
   }
 ]
