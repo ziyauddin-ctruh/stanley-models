@@ -1728,7 +1728,7 @@
   },
   {
     "id": 64,
-    "name": "CT 2",
+    "name": "Munich CT",
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_CT_2.webp",
@@ -1840,7 +1840,7 @@
   },
   {
     "id": 97,
-    "name": "Lavinia",
+    "name": "Lavinia 3 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Lavinia.webp",
@@ -1993,7 +1993,7 @@
   },
   {
     "id": 118,
-    "name": "Kimberly",
+    "name": "Kimberly 3 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Kimberly.webp",
@@ -2009,7 +2009,7 @@
   },
   {
     "id": 120,
-    "name": "Jukebox 2str",
+    "name": "Jukebox 2 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jukebox.webp",
