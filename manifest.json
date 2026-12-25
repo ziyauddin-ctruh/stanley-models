@@ -3136,5 +3136,40 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 177,
+    "name": "Valentino 2str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Valentino_2str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Valentino_2str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 71"
+      },
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
+  },
+  {
+    "id": 178,
+    "name": "Paradise",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Paradise_RECLINER.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Paradise_RECLINER.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 25"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD8"
+      }
+    }
   }
 ]
