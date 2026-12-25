@@ -3431,5 +3431,23 @@
         "material": "Cashmere 03"
       }
     }
+  },
+  {
+    "id": 193,
+    "name": "Cornell With Puffee",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Cornell With Puffee.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Cornell With Puffee.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 40"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1",
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
