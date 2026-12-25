@@ -3090,5 +3090,19 @@
         "swap_pvd_1": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 174,
+    "name": "Ying Yang",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/Yin Yang.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/Yin Yang.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C4",
+        "swap_paint_0": "M3"
+      }
+    }
   }
 ]
