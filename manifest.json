@@ -3379,5 +3379,28 @@
         "swap_paint_0": "M1"
       }
     }
+  },
+  {
+    "id": 190,
+    "name": "Abba 1 7 str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Abba1_7_str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Abba1_7_str.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 04"
+        },
+        {
+          "collection": "Classic",
+          "material": "Bamboo"
+        }
+      ],
+      "surfaces": {
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
