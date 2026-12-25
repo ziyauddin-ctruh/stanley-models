@@ -3171,5 +3171,25 @@
         "swap_pvd_0": "M_PVD8"
       }
     }
+  },
+  {
+    "id": 179,
+    "name": "Betty King Bed",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Betty_king_bed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Betty_king_bed.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 62"
+        },
+        {
+          "collection": "Classic",
+          "material": "Bodex"
+        }
+      ]
+    }
   }
 ]
