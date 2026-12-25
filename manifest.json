@@ -2622,5 +2622,19 @@
         "swap_pvd_paint_0": "M_PVD14"
       }
     }
+  },
+  {
+    "id": 152,
+    "name": "Geo",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Geo.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Geo.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
