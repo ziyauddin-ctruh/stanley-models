@@ -2984,5 +2984,28 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 169,
+    "name": "Glory",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_hilker_Glory.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_hilker_Glory.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Amore",
+          "material": "Amore 01"
+        }
+      ],
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
