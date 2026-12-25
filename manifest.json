@@ -2068,7 +2068,8 @@
     },
     "variants": [
       166,
-      167
+      167,
+      183
     ]
   },
   {
@@ -2935,7 +2936,8 @@
     },
     "variants": [
       120,
-      167
+      167,
+      183
     ]
   },
   {
@@ -2959,7 +2961,8 @@
     },
     "variants": [
       120,
-      166
+      166,
+      183
     ]
   },
   {
@@ -3249,5 +3252,33 @@
         "material": "Cashmere 15"
       }
     }
+  },
+  {
+    "id": 183,
+    "name": "JUKE BOX 3str L 3str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_JUKE_BOX_3str_L_3str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_JUKE_BOX_3str_L_3str.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 86"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    },
+    "variants": [
+      120,
+      166,
+      167
+    ]
   }
 ]
