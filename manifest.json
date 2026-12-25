@@ -3310,7 +3310,10 @@
       "surfaces": {
         "swap_pvd_0": "M_PVD1"
       }
-    }
+    },
+    "variants": [
+      198
+    ]
   },
   {
     "id": 186,
@@ -3512,5 +3515,25 @@
         "swap_pvd_1": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 198,
+    "name": "Rollo 1 2.5str",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo 1_2.5str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Rollo 1_2.5str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cloud",
+        "material": "Mango Mist"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    },
+    "variants": [
+      185
+    ]
   }
 ]
