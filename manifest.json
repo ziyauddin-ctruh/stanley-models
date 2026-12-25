@@ -717,7 +717,11 @@
         "swap_ceramic_0": "C1",
         "swap_paint_0": "M2"
       }
-    }
+    },
+    "brands": [
+      "SLN",
+      "SBH"
+    ]
   },
   {
     "id": 67,
