@@ -3007,5 +3007,23 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 170,
+    "name": "Princeton Low",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Princeton_Low.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Princeton_Low.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Beyond",
+        "material": "Beyond 03"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1",
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
