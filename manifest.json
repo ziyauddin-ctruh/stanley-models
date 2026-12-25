@@ -2608,5 +2608,19 @@
       148,
       149
     ]
+  },
+  {
+    "id": 151,
+    "name": "Fleet Foot 1",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Fleet_Foot_1.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Fleet_Foot_1.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_paint_0": "M_PVD14"
+      }
+    }
   }
 ]
