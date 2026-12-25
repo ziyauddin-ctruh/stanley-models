@@ -142,5 +142,10 @@
   [
     "SBH_Celestial_Small.glb",
     "SBH_Celestial_Medium.glb"
+  ],
+  [
+    "SBH_Curiosity.glb",
+    "SBH_Curiosity_B.glb",
+    "SBH_Curiosity_C.glb"
   ]
 ]

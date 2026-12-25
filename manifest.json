@@ -2500,5 +2500,59 @@
     "variants": [
       143
     ]
+  },
+  {
+    "id": 145,
+    "name": "Curiosity A",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Curiosity.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Curiosity.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      146,
+      147
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Curiosity B",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Curiosity_B.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Curiosity_B.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      145,
+      147
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Curiosity C",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Curiosity_C.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Curiosity_C.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      145,
+      146
+    ]
   }
 ]
