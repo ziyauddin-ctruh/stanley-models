@@ -2636,5 +2636,19 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 153,
+    "name": "Oblivious Set",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Oblivious_Set.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Oblivious_Set.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
