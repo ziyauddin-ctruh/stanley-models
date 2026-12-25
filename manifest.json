@@ -3334,5 +3334,13 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 187,
+    "name": "Popular",
+    "brand": "SBH",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Popular.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Popular.glb"
   }
 ]
