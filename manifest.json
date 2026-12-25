@@ -580,8 +580,8 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Candy_Pop_Arm_Chair.glb",
     "presets": {
       "upholstery": {
-        "collection": "Euro Napa",
-        "material": "Dark Knight"
+        "collection": "Euro Nappa",
+        "material": "Euro Nappa 88"
       },
       "surfaces": {
         "swap_pvd_0": "M_PVD12"
