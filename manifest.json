@@ -3362,5 +3362,22 @@
         }
       ]
     }
+  },
+  {
+    "id": 189,
+    "name": "Noah 3str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Noah_3str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Noah_3str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Amore",
+        "material": "Amore 02"
+      },
+      "surfaces": {
+        "swap_paint_0": "M1"
+      }
+    }
   }
 ]
