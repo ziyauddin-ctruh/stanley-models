@@ -3235,5 +3235,19 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 182,
+    "name": "Milo",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Milo.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Milo.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 15"
+      }
+    }
   }
 ]
