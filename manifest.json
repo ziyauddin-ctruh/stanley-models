@@ -3218,5 +3218,22 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 181,
+    "name": "Elke",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Elke.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Elke.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 71"
+      },
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
