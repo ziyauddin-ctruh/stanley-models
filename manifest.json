@@ -881,7 +881,7 @@
   },
   {
     "id": 36,
-    "name": "Grand Theory 2 Dining Chair",
+    "name": "Grand-Theory-2 DC",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_GRAND_THEORY_2_DC.webp",
@@ -907,7 +907,7 @@
   },
   {
     "id": 37,
-    "name": "Grand Theory 2 Dining Table",
+    "name": "Grand-Theory-2 DT",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_GRAND_THEORY_2_DT.webp",
@@ -942,7 +942,7 @@
   },
   {
     "id": 80,
-    "name": "Grand Theory CT 1",
+    "name": "Grand-Theory CT 1",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_CT_1.webp",
@@ -963,7 +963,7 @@
   },
   {
     "id": 81,
-    "name": "Grand Theory CT 2",
+    "name": "Grand-Theory CT 2",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_CT_2.webp",
@@ -1940,7 +1940,7 @@
   },
   {
     "id": 115,
-    "name": "Grand Theory 3Str",
+    "name": "Grand-Theory 3Str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand Theory.webp",
@@ -2224,7 +2224,7 @@
   },
   {
     "id": 133,
-    "name": "Grand Theory 1Str",
+    "name": "Grand-Theory 1 str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_1_str.webp",
@@ -2251,7 +2251,7 @@
   },
   {
     "id": 134,
-    "name": "Grand Theory 2.5Str",
+    "name": "Grand-Theory 2.5Str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Grand_Theory_2.5_str.webp",
