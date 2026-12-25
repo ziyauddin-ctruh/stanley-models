@@ -2554,5 +2554,59 @@
       145,
       146
     ]
+  },
+  {
+    "id": 148,
+    "name": "EGGSIGHTMENT SET",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_EGGSIGHTMENT_SET.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_EGGSIGHTMENT_SET.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD2"
+      }
+    },
+    "variants": [
+      149,
+      150
+    ]
+  },
+  {
+    "id": 149,
+    "name": "EGGSIGHTMENT SMALL",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_EGGSIGHTMENT_SMALL.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_EGGSIGHTMENT_SMALL.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD2"
+      }
+    },
+    "variants": [
+      148,
+      150
+    ]
+  },
+  {
+    "id": 150,
+    "name": "EGGSIGHTMENT CT",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_EGGSIGHTMENT_CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_EGGSIGHTMENT_CT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD2"
+      }
+    },
+    "variants": [
+      148,
+      149
+    ]
   }
 ]
