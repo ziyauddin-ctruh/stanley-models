@@ -2462,5 +2462,41 @@
     "variants": [
       99
     ]
+  },
+  {
+    "id": 143,
+    "name": "Celestial Small",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Celestial_Small.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Celestial_Small.glb",
+    "hidden": true,
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      144
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Celestial Medium",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Celestial_Medium.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Celestial_Medium.glb",
+    "hidden": true,
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2"
+      }
+    },
+    "variants": [
+      143
+    ]
   }
 ]
