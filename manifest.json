@@ -2470,7 +2470,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Celestial_Small.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Celestial_Small.glb",
-    "hidden": true,
     "presets": {
       "surfaces": {
         "swap_ceramic_0": "C1",
@@ -2488,7 +2487,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Celestial_Medium.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Celestial_Medium.glb",
-    "hidden": true,
     "presets": {
       "surfaces": {
         "swap_ceramic_0": "C1",
