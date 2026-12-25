@@ -3104,5 +3104,22 @@
         "swap_paint_0": "M3"
       }
     }
+  },
+  {
+    "id": 175,
+    "name": "Bruno",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Bruno.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Bruno.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 02"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
