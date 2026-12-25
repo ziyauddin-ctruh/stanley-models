@@ -1775,10 +1775,20 @@
       59
     ],
     "presets": {
-      "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
-      },
+      "upholstery": [
+        {
+          "collection": "Scandinavia Max",
+          "material": "Crystal Peak"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        }
+      ],
       "surfaces": {
         "swap_paint_0": "M1"
       }
@@ -1796,10 +1806,20 @@
       59
     ],
     "presets": {
-      "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
-      },
+      "upholstery": [
+        {
+          "collection": "Scandinavia Max",
+          "material": "Crystal Peak"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        }
+      ],
       "surfaces": {
         "swap_paint_0": "M1"
       }
@@ -1817,10 +1837,20 @@
       58
     ],
     "presets": {
-      "upholstery": {
-        "collection": "Scandinavia Max",
-        "material": "Taupe Rush"
-      },
+      "upholstery": [
+        {
+          "collection": "Scandinavia Max",
+          "material": "Crystal Peak"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        },
+        {
+          "collection": "Scandinavia Max",
+          "material": "Taupe Rush"
+        }
+      ],
       "surfaces": {
         "swap_paint_0": "M1"
       }
