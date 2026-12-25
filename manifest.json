@@ -2115,7 +2115,8 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Pizzaria.glb",
     "presets": {
       "surfaces": {
-        "swap_ceramic_0": "C7"
+        "swap_ceramic_0": "C7",
+        "swap_paint_ss": "M2"
       }
     }
   },
