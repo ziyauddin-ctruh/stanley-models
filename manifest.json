@@ -3417,5 +3417,19 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 192,
+    "name": "Conrad Sofa cum Bed",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Conrad_sofa_cum_bed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Conrad_sofa_cum_bed.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 03"
+      }
+    }
   }
 ]
