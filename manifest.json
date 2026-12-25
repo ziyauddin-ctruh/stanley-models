@@ -3494,5 +3494,23 @@
         }
       ]
     }
+  },
+  {
+    "id": 197,
+    "name": "Jade Senior (With Pouffe)",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Jade_Senior_Armchair_with_poufee.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Jade_Senior_Armchair_with_poufee.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 59"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1",
+        "swap_pvd_1": "M_PVD1"
+      }
+    }
   }
 ]
