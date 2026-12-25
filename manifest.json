@@ -3474,5 +3474,25 @@
     "configurable": false,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Cute.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Cute.glb"
+  },
+  {
+    "id": 196,
+    "name": "Marvel queen bed",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Marvel_queen_bed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Marvel_queen_bed.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 02"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 33"
+        }
+      ]
+    }
   }
 ]
