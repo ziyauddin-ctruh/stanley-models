@@ -3692,5 +3692,56 @@
         "material": "Cashmere 03"
       }
     }
+  },
+  {
+    "id": 207,
+    "name": "Senart 3str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Senart_3str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Senart_3str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Beyond",
+        "material": "Beyond 06"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
+  },
+  {
+    "id": 208,
+    "name": "Senart 1str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Senart_1str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Senart_1str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Beyond",
+        "material": "Beyond 06"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
+  },
+  {
+    "id": 209,
+    "name": "Senart 2str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Senart_2str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Senart_2str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Beyond",
+        "material": "Beyond 06"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
