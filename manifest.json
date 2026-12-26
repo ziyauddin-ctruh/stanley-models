@@ -4209,6 +4209,29 @@
     "brand": "St_Hilker",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Stuttgart_Table.webp",
-    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Stuttgart_Table.glb"
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Stuttgart_Table.glb",
+    "variants": [
+      236
+    ]
+  },
+  {
+    "id": 236,
+    "name": "Stuttgart Side Table",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Stuttgart_Side_Table.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Stuttgart_Side_Table.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 09"
+      },
+      "surfaces": {
+        "swap_pvd_0": "M_PVD8"
+      }
+    },
+    "variants": [
+      235
+    ]
   }
 ]
