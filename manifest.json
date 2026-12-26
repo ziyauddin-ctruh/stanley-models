@@ -3678,5 +3678,19 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 206,
+    "name": "Stavanger",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Stavanger.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Stavanger.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 03"
+      }
+    }
   }
 ]
