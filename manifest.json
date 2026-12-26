@@ -3624,5 +3624,19 @@
       201,
       202
     ]
+  },
+  {
+    "id": 204,
+    "name": "Elaris Bed Bench",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN _Elaris Bed Bench.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN _Elaris Bed Bench.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 03"
+      }
+    }
   }
 ]
