@@ -4127,5 +4127,13 @@
         "swap_pvd_0": "M_PVD16"
       }
     }
+  },
+  {
+    "id": 231,
+    "name": "Magnus Opus",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN _Magnus Opus_unique_top.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN _Magnus Opus_unique_top.glb"
   }
 ]
