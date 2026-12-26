@@ -4056,5 +4056,19 @@
         "swap_pvd_0": "M_PVD13"
       }
     }
+  },
+  {
+    "id": 227,
+    "name": "Primo Opera",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Primo Opera.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Primo Opera.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
