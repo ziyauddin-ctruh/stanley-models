@@ -4002,5 +4002,22 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 224,
+    "name": "Yale",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Yale.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Yale.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 08"
+      },
+      "surfaces": {
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
