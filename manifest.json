@@ -4135,5 +4135,28 @@
     "configurable": false,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN _Magnus Opus_unique_top.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN _Magnus Opus_unique_top.glb"
+  },
+  {
+    "id": 232,
+    "name": "Peace",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Peace.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Peace.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 30"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_paint_0": "M_PVD16"
+      }
+    }
   }
 ]
