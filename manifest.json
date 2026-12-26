@@ -4233,5 +4233,22 @@
     "variants": [
       235
     ]
+  },
+  {
+    "id": 237,
+    "name": "Albury",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Albury.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Albury.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Nappa",
+        "material": "Euro Nappa 02"
+      },
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
