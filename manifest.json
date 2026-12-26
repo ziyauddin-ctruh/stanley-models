@@ -3780,5 +3780,13 @@
         "swap_pvd_0": "M_PVD15"
       }
     }
+  },
+  {
+    "id": 212,
+    "name": "Detmold CT",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Detmold _CT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Detmold _CT.glb"
   }
 ]
