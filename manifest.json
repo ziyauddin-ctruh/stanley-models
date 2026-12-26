@@ -3535,5 +3535,13 @@
     "variants": [
       185
     ]
+  },
+  {
+    "id": 199,
+    "name": "Popular",
+    "brand": "SLN",
+    "configurable": false,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Popular.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Popular.glb"
   }
 ]
