@@ -4019,5 +4019,19 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 225,
+    "name": "Wonderwave Lux Console",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Wonderwave Lux.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Wonderwave Lux.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C12",
+        "swap_pvd_0": "M_PVD5"
+      }
+    }
   }
 ]
