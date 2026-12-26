@@ -4158,5 +4158,39 @@
         "swap_pvd_paint_0": "M_PVD16"
       }
     }
+  },
+  {
+    "id": 233,
+    "name": "Dusseldorf 1str",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Dusseldorf_1str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Dusseldorf_1str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Euro Nappa",
+        "material": "Euro Nappa 79"
+      },
+      "surfaces": {
+        "swap_paint_0": "M2",
+        "swap_paint_1": "M1",
+        "swap_veener_0": "V1"
+      }
+    },
+    "variants": [
+      234
+    ]
+  },
+  {
+    "id": 234,
+    "name": "Dusseldorf 3 STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Dusseldorf 3 STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Dusseldorf 3 STR.glb",
+    "hidden": true,
+    "variants": [
+      233
+    ]
   }
 ]
