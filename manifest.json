@@ -4250,5 +4250,22 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 238,
+    "name": "Andy",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Andy.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Andy.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cloud",
+        "material": "Cassata Cream"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
