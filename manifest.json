@@ -4078,10 +4078,6 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Oslo.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oslo.glb",
-    "brands": [
-      "SLN",
-      "SBH"
-    ],
     "presets": {
       "upholstery": {
         "collection": "Cashmere",
