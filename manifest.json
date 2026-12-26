@@ -4104,5 +4104,28 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 230,
+    "name": "Body And Soul",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Body And Soul.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Body And Soul.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 01"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 80"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD16"
+      }
+    }
   }
 ]
