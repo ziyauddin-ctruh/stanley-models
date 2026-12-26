@@ -3959,5 +3959,20 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 221,
+    "name": "Mozart DT",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Mozart_DT.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Mozart_DT.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C7",
+        "swap_pvd_0": "M_PVD1",
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
