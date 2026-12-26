@@ -3757,5 +3757,28 @@
         "swap_pvd_ss_0": "M_SS1"
       }
     }
+  },
+  {
+    "id": 211,
+    "name": "Grace",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Grace.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Grace.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cabana",
+          "material": "Cabana 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 35"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD15"
+      }
+    }
   }
 ]
