@@ -3838,6 +3838,68 @@
         "collection": "Cashmere",
         "material": "Cashmere 27"
       }
-    }
+    },
+    "variants": [
+      215,
+      216,
+      217
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Time 1str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Time_1str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Time_1str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 27"
+      }
+    },
+    "variants": [
+      214,
+      216,
+      217
+    ]
+  },
+  {
+    "id": 216,
+    "name": "Time 3str",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Time_3str.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Time_3str.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 27"
+      }
+    },
+    "variants": [
+      214,
+      215,
+      217
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Time 3 STR + RH Daybed",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/Time 3 STR + RH Daybed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/Time 3 STR + RH Daybed.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 27"
+      }
+    },
+    "variants": [
+      214,
+      215,
+      216
+    ]
   }
 ]
