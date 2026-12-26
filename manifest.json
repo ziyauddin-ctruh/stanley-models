@@ -1865,12 +1865,12 @@
     "presets": {
       "upholstery": [
         {
-          "collection": "Cashmere",
-          "material": "Cashmere 04"
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 02"
         },
         {
           "collection": "Cashmere",
-          "material": "Cashmere 08"
+          "material": "Cashmere 03"
         }
       ],
       "surfaces": {
