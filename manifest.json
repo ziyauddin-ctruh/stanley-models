@@ -3638,5 +3638,45 @@
         "material": "Cashmere 03"
       }
     }
+  },
+  {
+    "id": 205,
+    "name": "POPPY BUDS",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_POPPY_BUDS_A.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_POPPY_BUDS_A.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 46"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 52"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 54"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 24"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 24"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C7",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
