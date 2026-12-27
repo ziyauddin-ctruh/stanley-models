@@ -4869,7 +4869,21 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Feelgood_Recliner.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Feelgood_Recliner.glb",
-    "hidden": true
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 48"
+        }
+      ],
+      "surfaces": {
+        "swap_paint_0": "M1"
+      }
+    }
   },
   {
     "id": 270,
