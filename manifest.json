@@ -4436,5 +4436,34 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 247,
+    "name": "Munich 3 STR",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St. Hilker_Munich 3 STR.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/St. Hilker_Munich 3 STR.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Beyond",
+          "material": "Beyond 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 20"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 20"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M1",
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
