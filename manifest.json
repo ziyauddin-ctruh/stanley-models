@@ -4753,5 +4753,30 @@
         }
       ]
     }
+  },
+  {
+    "id": 265,
+    "name": "Fruits Of Paradise",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Fruits Of Paradise.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Fruits Of Paradise.glb",
+    "hidden": true
+  },
+  {
+    "id": 266,
+    "name": "Paradiso Bloom",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Paradiso BloomA.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Paradiso BloomA.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C1",
+        "swap_paint_0": "M2",
+        "swap_paint_1": "M3",
+        "swap_paint_2": "M3"
+      }
+    }
   }
 ]
