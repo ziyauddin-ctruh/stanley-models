@@ -4413,5 +4413,28 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 246,
+    "name": "Tuxedo Odd Chair",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Tuxedo_odd chair.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Tuxedo_odd chair.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cloud",
+          "material": "Bread Pudding"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 90"
+        }
+      ],
+      "surfaces": {
+        "swap_veener_0": "V2"
+      }
+    }
   }
 ]
