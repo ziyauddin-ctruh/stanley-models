@@ -4650,5 +4650,19 @@
         "material": "Cashmere 02"
       }
     }
+  },
+  {
+    "id": 259,
+    "name": "Zita Bed King",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Zita_bed king.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Zita_bed king.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 03"
+      }
+    }
   }
 ]
