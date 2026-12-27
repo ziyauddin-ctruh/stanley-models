@@ -4861,5 +4861,38 @@
         "material": "Cashmere 71"
       }
     }
+  },
+  {
+    "id": 269,
+    "name": "Feelgood Recliner",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Feelgood_Recliner.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Feelgood_Recliner.glb",
+    "hidden": true
+  },
+  {
+    "id": 270,
+    "name": "Harmony",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Harmony.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Harmony.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 41"
+        }
+      ],
+      "surfaces": {
+        "swap_paint_0": "M2",
+        "swap_paint_1": "M2"
+      }
+    }
   }
 ]
