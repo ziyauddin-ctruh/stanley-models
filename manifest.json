@@ -4847,5 +4847,19 @@
         "material": "Cashmere 01"
       }
     }
+  },
+  {
+    "id": 268,
+    "name": "Frankfurt",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Frankfurt.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Frankfurt.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 71"
+      }
+    }
   }
 ]
