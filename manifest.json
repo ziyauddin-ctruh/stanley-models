@@ -4926,5 +4926,22 @@
         "swap_veener_0": "V2"
       }
     }
+  },
+  {
+    "id": 272,
+    "name": "Taby",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Taby.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Taby.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 31"
+      },
+      "surfaces": {
+        "swap_veener_0": "V1"
+      }
+    }
   }
 ]
