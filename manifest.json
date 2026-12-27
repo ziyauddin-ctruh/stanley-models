@@ -4489,5 +4489,22 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 249,
+    "name": "Dream",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/St_Hilker_Dream.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/St_Hilker_Dream.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 01"
+      },
+      "surfaces": {
+        "swap_pvd_ss_0": "M_PVD13"
+      }
+    }
   }
 ]
