@@ -4537,5 +4537,19 @@
         "material": "Cashmere 47"
       }
     }
+  },
+  {
+    "id": 252,
+    "name": "Gunncraft",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Gunncraft Round.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Gunncraft Round.glb",
+    "presets": {
+      "surfaces": {
+        "swap_ceramic_0": "C7",
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
