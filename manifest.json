@@ -4329,5 +4329,32 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 242,
+    "name": "Bobby Chair",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Bobby Chair.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Bobby Chair.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 59"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 43"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
