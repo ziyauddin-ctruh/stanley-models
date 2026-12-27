@@ -4761,7 +4761,62 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Fruits Of Paradise.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Fruits Of Paradise.glb",
-    "hidden": true
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 62"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 61"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 56"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 22"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 16"
+        },
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 57"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 88"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 63"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 02"
+        }
+      ],
+      "surfaces": {
+        "swap_ceramic_0": "C5",
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   },
   {
     "id": 266,
