@@ -4306,5 +4306,28 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 241,
+    "name": "Lily",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Lily.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Lily.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Cabana",
+          "material": "Cabana 02"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 87"
+        }
+      ],
+      "surfaces": {
+        "swap_pvd_0": "M_PVD1"
+      }
+    }
   }
 ]
