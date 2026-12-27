@@ -4664,5 +4664,19 @@
         "material": "Cashmere 03"
       }
     }
+  },
+  {
+    "id": 260,
+    "name": "Edison King Bed",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Edison_kingbed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Edison_kingbed.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cabana",
+        "material": "Cabana 01"
+      }
+    }
   }
 ]
