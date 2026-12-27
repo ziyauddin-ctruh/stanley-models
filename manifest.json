@@ -4523,5 +4523,19 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 251,
+    "name": "Echo",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Echo.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Echo.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 47"
+      }
+    }
   }
 ]
