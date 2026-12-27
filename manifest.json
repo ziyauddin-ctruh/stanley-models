@@ -4373,5 +4373,28 @@
         "swap_pvd_0": "M_PVD1"
       }
     }
+  },
+  {
+    "id": 244,
+    "name": "Love",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Love.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Love.glb",
+    "presets": {
+      "upholstery": [
+        {
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 03"
+        }
+      ],
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
