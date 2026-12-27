@@ -4678,5 +4678,19 @@
         "material": "Cabana 01"
       }
     }
+  },
+  {
+    "id": 261,
+    "name": "Wonder Rope",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Wonder_Rope.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Wonder_Rope.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cashmere",
+        "material": "Cashmere 01"
+      }
+    }
   }
 ]
