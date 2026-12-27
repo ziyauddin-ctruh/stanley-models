@@ -4551,5 +4551,22 @@
         "swap_paint_0": "M2"
       }
     }
+  },
+  {
+    "id": 253,
+    "name": "Burnie",
+    "brand": "SBH",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Burnie.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Burnie.glb",
+    "presets": {
+      "upholstery": {
+        "collection": "Cloud",
+        "material": "Tender Lyche"
+      },
+      "surfaces": {
+        "swap_paint_0": "M2"
+      }
+    }
   }
 ]
