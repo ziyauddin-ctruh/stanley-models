@@ -3602,10 +3602,16 @@
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SBH_Aston_1str.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SBH_Aston_1str.glb",
     "presets": {
-      "upholstery": {
-        "collection": "Cashmere",
-        "material": "Cashmere 01"
-      }
+      "upholstery": [
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 01"
+        },
+        {
+          "collection": "Cashmere",
+          "material": "Cashmere 08"
+        }
+      ]
     },
     "variants": [
       201,
