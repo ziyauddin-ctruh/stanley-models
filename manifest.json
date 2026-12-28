@@ -1248,7 +1248,7 @@
   },
   {
     "id": 62,
-    "name": "Rollo 2",
+    "name": "Rollo-2",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo_2.webp",
@@ -3302,7 +3302,7 @@
   },
   {
     "id": 185,
-    "name": "Rollo 1 3str",
+    "name": "Rollo-1 3str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo 1_3str.webp",
@@ -3523,7 +3523,7 @@
   },
   {
     "id": 198,
-    "name": "Rollo 1 2.5str",
+    "name": "Rollo-1 2.5str",
     "brand": "SLN",
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_Rollo 1_2.5str.webp",
