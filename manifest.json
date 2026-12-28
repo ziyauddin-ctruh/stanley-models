@@ -621,12 +621,12 @@
     "presets": {
       "upholstery": [
         {
-          "collection": "Euro Napa",
-          "material": "Designer Grey"
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
         },
         {
-          "collection": "Atelier Weave",
-          "material": "Silver Fog"
+          "collection": "Beyond",
+          "material": "Beyond 05"
         }
       ],
       "surfaces": {
@@ -648,12 +648,12 @@
     "presets": {
       "upholstery": [
         {
-          "collection": "Euro Napa",
-          "material": "Designer Grey"
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
         },
         {
-          "collection": "Atelier Weave",
-          "material": "Silver Fog"
+          "collection": "Beyond",
+          "material": "Beyond 05"
         }
       ],
       "surfaces": {
@@ -675,12 +675,12 @@
     "presets": {
       "upholstery": [
         {
-          "collection": "Euro Napa",
-          "material": "Designer Grey"
+          "collection": "Euro Nappa",
+          "material": "Euro Nappa 42"
         },
         {
-          "collection": "Atelier Weave",
-          "material": "Silver Fog"
+          "collection": "Beyond",
+          "material": "Beyond 05"
         }
       ],
       "surfaces": {
