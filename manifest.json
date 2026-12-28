@@ -5013,5 +5013,14 @@
       137,
       138
     ]
+  },
+  {
+    "id": 276,
+    "name": "Detmold L Shape Sofa",
+    "brand": "St_Hilker",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/ST_Detmold_Lshape_sofa.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/ST_Detmold_Lshape_sofa.glb",
+    "hidden": true
   }
 ]
