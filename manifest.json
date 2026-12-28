@@ -2102,7 +2102,8 @@
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_Oasis.glb",
     "variants": [
       137,
-      138
+      138,
+      275
     ],
     "presets": {
       "upholstery": [
@@ -2430,7 +2431,8 @@
     },
     "variants": [
       121,
-      138
+      138,
+      275
     ]
   },
   {
@@ -2457,7 +2459,8 @@
     },
     "variants": [
       121,
-      137
+      137,
+      275
     ]
   },
   {
@@ -4997,5 +5000,18 @@
     "configurable": true,
     "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_ENCHANTED.webp",
     "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_ENCHANTED.glb"
+  },
+  {
+    "id": 275,
+    "name": "OASIS Day Bed",
+    "brand": "SLN",
+    "configurable": true,
+    "thumbnail_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/thumbnails/SLN_OASIS_3_daybed.webp",
+    "model_url": "https://raw.githubusercontent.com/ziyauddin-ctruh/stanley-models/viewer-uat-tables/models/SLN_OASIS_3_daybed.glb",
+    "variants": [
+      121,
+      137,
+      138
+    ]
   }
 ]
